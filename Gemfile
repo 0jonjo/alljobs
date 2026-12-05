@@ -38,4 +38,4 @@ end
 gem 'kamal', require: false
 gem 'thruster', require: false
 
-gem 'tzinfo-data', platforms: %i[mingw mswin x64_mingw jruby]
+gem 'tzinfo-data', platforms: %i[windows jruby]
