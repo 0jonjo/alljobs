@@ -133,7 +133,7 @@ GEM
       actionview (>= 5.0.0)
       activesupport (>= 5.0.0)
     json (2.21.2)
-    jwt (2.10.3)
+    jwt (3.3.2)
       base64
     kamal (2.11.0)
       activesupport (>= 7.0)
@@ -327,9 +327,9 @@ GEM
     tsort (0.2.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
-    unicode-display_width (3.1.4)
-      unicode-emoji (~> 4.0, >= 4.0.4)
-    unicode-emoji (4.0.4)
+    unicode-display_width (3.3.0)
+      unicode-emoji (~> 4.3)
+    unicode-emoji (4.3.0)
     uri (1.1.1)
     useragent (0.16.11)
     warden (1.2.9)
@@ -350,14 +350,14 @@ DEPENDENCIES
   factory_bot_rails (~> 6.2)
   faker (~> 3.0)
   jbuilder (~> 2.11)
-  jwt (>= 2.8.0)
+  jwt (~> 3.3)
   kamal
   letter_opener (~> 1.10)
   pagy (~> 9.0)
   pg (~> 1.4, >= 1.4.0)
   puma (~> 8.0, >= 8.0.3)
   rack-mini-profiler (~> 2.3)
-  rails (~> 8.0)
+  rails (~> 8.1)
   rspec-rails (~> 7.0)
   rubocop
   rubocop-rails
@@ -369,7 +369,7 @@ DEPENDENCIES
   tzinfo-data
 
 RUBY VERSION
-   ruby 3.4.13p195
+   ruby 4.0.10p0
 
 BUNDLED WITH
-   2.6.3
+   4.1.1
