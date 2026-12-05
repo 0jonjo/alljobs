@@ -3,16 +3,16 @@
 source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby '~> 3.4.13'
+ruby '~> 4.0.10'
 
 gem 'bootsnap', '>= 1.16.0', require: false
 gem 'devise', '~> 5.0'
 gem 'jbuilder', '~> 2.11'
-gem 'jwt', '>= 2.8.0'
+gem 'jwt', '~> 3.3'
 gem 'pagy', '~> 9.0'
 gem 'pg', '~> 1.4', '>= 1.4.0'
 gem 'puma', '~> 8.0', '>= 8.0.3'
-gem 'rails', '~> 8.0'
+gem 'rails', '~> 8.1'
 gem 'solid_queue'
 
 group :development, :test do
