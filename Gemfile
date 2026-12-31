@@ -11,7 +11,7 @@ gem 'jbuilder', '~> 2.11'
 gem 'jwt', '~> 3.3'
 gem 'pagy', '~> 9.0'
 gem 'pg', '~> 1.4', '>= 1.4.0'
-gem 'puma', '~> 8.0', '>= 8.0.3'
+gem 'puma', '~> 8.1'
 gem 'rails', '~> 8.1'
 gem 'solid_queue'
 
